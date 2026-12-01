@@ -1,0 +1,14 @@
+{
+  "welcome_title": {
+    "es": "Aule para familias",
+    "en": "Aule for families"
+  },
+  "welcome_body": {
+    "es": "Sigue lo que tu hijo aprende con Aule. Esta app está en construcción: mientras tanto, el tutor funciona en el navegador.",
+    "en": "Follow what your child learns with Aule. This app is being built: meanwhile, the tutor works in the browser."
+  },
+  "open_playground": {
+    "es": "Abrir Aule en el navegador",
+    "en": "Open Aule in the browser"
+  }
+}
