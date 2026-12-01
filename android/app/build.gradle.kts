@@ -1,70 +1,46 @@
-import java.util.Properties
-
 plugins {
     id("com.android.application")
-    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
-    id("dev.flutter.flutter-gradle-plugin")
+    id("org.jetbrains.kotlin.android")
+    id("org.jetbrains.kotlin.plugin.compose")
 }
-
-val uploadPropertiesFile = rootProject.file("key.properties")
-val uploadProperties = Properties().apply {
-    if (uploadPropertiesFile.isFile) uploadPropertiesFile.inputStream().use { load(it) }
-}
-val missingUploadFields = listOf("storeFile", "storePassword", "keyAlias", "keyPassword")
-    .filter { uploadProperties.getProperty(it).isNullOrBlank() }
 
 android {
     namespace = "com.meetaule.aule"
-    // permission_handler_android compiles against Android 17.
-    compileSdk = 37
-    ndkVersion = flutter.ndkVersion
+    compileSdk = 36
 
+    defaultConfig {
+        applicationId = "com.meetaule.aule"
+        minSdk = 26
+        targetSdk = 36
+        versionCode = 1
+        versionName = "0.1.0"
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+        }
+    }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
-
-    defaultConfig {
-        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.meetaule.aule"
-        // You can update the following values to match your application needs.
-        // For more information, see: https://flutter.dev/to/review-gradle-config.
-        minSdk = flutter.minSdkVersion
-        targetSdk = flutter.targetSdkVersion
-        // Uses the version code from pubspec.yaml. When using split APKs, 1000 * ABI_VERSION
-        // is added automatically by Flutter. (https://developer.android.com/studio/build/configure-apk-splits#configure-APK-versions)
-        // You can force using the value of versionCode by specifying the `-P force-version-code-ignoring-abi=true`
-        // flag during build.
-        versionCode = flutter.versionCode
-        versionName = flutter.versionName
-    }
-
-    if (uploadPropertiesFile.isFile && missingUploadFields.isEmpty()) {
-        signingConfigs.create("upload") {
-            storeFile = rootProject.file(uploadProperties.getProperty("storeFile"))
-            storePassword = uploadProperties.getProperty("storePassword")
-            keyAlias = uploadProperties.getProperty("keyAlias")
-            keyPassword = uploadProperties.getProperty("keyPassword")
-        }
-    }
-    buildTypes.getByName("release").signingConfig = signingConfigs.findByName("upload")
-}
-
-// An incomplete local signing setup should fail a release without blocking debug builds.
-if (uploadPropertiesFile.isFile && missingUploadFields.isNotEmpty()) {
-    tasks.matching { it.name == "preReleaseBuild" }.configureEach {
-        doFirst {
-            throw GradleException("Incomplete Android upload signing settings: ${missingUploadFields.joinToString()}")
-        }
+    buildFeatures {
+        compose = true
     }
 }
 
 kotlin {
-    compilerOptions {
-        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
-    }
+    jvmToolchain(17)
 }
 
-flutter {
-    source = "../.."
+dependencies {
+    val composeBom = platform("androidx.compose:compose-bom:2025.10.00")
+    implementation(composeBom)
+    implementation("androidx.activity:activity-compose:1.11.0")
+    implementation("androidx.compose.material3:material3")
+    implementation("androidx.compose.ui:ui")
+    implementation("androidx.compose.ui:ui-tooling-preview")
+    debugImplementation("androidx.compose.ui:ui-tooling")
 }

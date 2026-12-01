@@ -1,0 +1,54 @@
+{
+  "sourceLanguage": "es",
+  "strings": {
+    "open_playground": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Aule en el navegador"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Aule in the browser"
+          }
+        }
+      }
+    },
+    "welcome_body": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sigue lo que tu hijo aprende con Aule. Esta app está en construcción: mientras tanto, el tutor funciona en el navegador."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Follow what your child learns with Aule. This app is being built: meanwhile, the tutor works in the browser."
+          }
+        }
+      }
+    },
+    "welcome_title": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aule para familias"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aule for families"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

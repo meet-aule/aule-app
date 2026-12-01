@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tool/strings.py from shared/strings/strings.json. -->
+<resources>
+    <string name="open_playground">Open Aule in the browser</string>
+    <string name="welcome_body">Follow what your child learns with Aule. This app is being built: meanwhile, the tutor works in the browser.</string>
+    <string name="welcome_title">Aule for families</string>
+</resources>
