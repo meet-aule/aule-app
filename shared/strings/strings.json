@@ -10,5 +10,13 @@
   "open_playground": {
     "es": "Abrir Aule en el navegador",
     "en": "Open Aule in the browser"
+  },
+  "privacy_policy": {
+    "es": "Política de privacidad",
+    "en": "Privacy policy"
+  },
+  "browser_unavailable": {
+    "es": "Se necesita un navegador para abrir este enlace.",
+    "en": "A browser is needed to open this link."
   }
 }

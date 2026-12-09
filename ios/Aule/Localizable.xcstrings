@@ -1,6 +1,22 @@
 {
   "sourceLanguage": "es",
   "strings": {
+    "browser_unavailable": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se necesita un navegador para abrir este enlace."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A browser is needed to open this link."
+          }
+        }
+      }
+    },
     "open_playground": {
       "localizations": {
         "es": {
@@ -13,6 +29,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Open Aule in the browser"
+          }
+        }
+      }
+    },
+    "privacy_policy": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Política de privacidad"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy policy"
           }
         }
       }

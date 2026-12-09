@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Written by tool/strings.py from shared/strings/strings.json. -->
 <resources>
+    <string name="browser_unavailable">Se necesita un navegador para abrir este enlace.</string>
     <string name="open_playground">Abrir Aule en el navegador</string>
+    <string name="privacy_policy">Política de privacidad</string>
     <string name="welcome_body">Sigue lo que tu hijo aprende con Aule. Esta app está en construcción: mientras tanto, el tutor funciona en el navegador.</string>
     <string name="welcome_title">Aule para familias</string>
 </resources>
