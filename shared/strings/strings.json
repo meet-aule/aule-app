@@ -10,5 +10,29 @@
   "open_playground": {
     "es": "Abrir Aule en el navegador",
     "en": "Open Aule in the browser"
+  },
+  "privacy_policy": {
+    "es": "Política de privacidad",
+    "en": "Privacy policy"
+  },
+  "browser_unavailable": {
+    "es": "Se necesita un navegador para abrir este enlace.",
+    "en": "A browser is needed to open this link."
+  },
+  "erase_account": {
+    "es": "Borrar mi cuenta",
+    "en": "Erase my account"
+  },
+  "erase_account_instructions": {
+    "es": "Abre tu cuenta familiar en el navegador e inicia sesión si te lo pide. En el panel familiar, abre el menú y elige «Mi cuenta y mis datos». Escribe tu correo, pulsa «Borrar mi cuenta» y confirma el borrado.",
+    "en": "Open your family account in the browser and sign in if asked. In the family dashboard, open the menu and choose “My account and my data”. Enter your email, choose “Erase my account” and confirm deletion."
+  },
+  "open_family_account": {
+    "es": "Abrir mi cuenta",
+    "en": "Open my account"
+  },
+  "close": {
+    "es": "Cerrar",
+    "en": "Close"
   }
 }
