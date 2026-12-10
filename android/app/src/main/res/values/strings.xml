@@ -2,6 +2,10 @@
 <!-- Written by tool/strings.py from shared/strings/strings.json. -->
 <resources>
     <string name="browser_unavailable">Se necesita un navegador para abrir este enlace.</string>
+    <string name="close">Cerrar</string>
+    <string name="erase_account">Borrar mi cuenta</string>
+    <string name="erase_account_instructions">Abre tu cuenta familiar en el navegador e inicia sesión si te lo pide. En el panel familiar, abre el menú y elige «Mi cuenta y mis datos». Escribe tu correo, pulsa «Borrar mi cuenta» y confirma el borrado.</string>
+    <string name="open_family_account">Abrir mi cuenta</string>
     <string name="open_playground">Abrir Aule en el navegador</string>
     <string name="privacy_policy">Política de privacidad</string>
     <string name="welcome_body">Sigue lo que tu hijo aprende con Aule. Esta app está en construcción: mientras tanto, el tutor funciona en el navegador.</string>

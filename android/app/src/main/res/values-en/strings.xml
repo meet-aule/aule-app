@@ -2,6 +2,10 @@
 <!-- Written by tool/strings.py from shared/strings/strings.json. -->
 <resources>
     <string name="browser_unavailable">A browser is needed to open this link.</string>
+    <string name="close">Close</string>
+    <string name="erase_account">Erase my account</string>
+    <string name="erase_account_instructions">Open your family account in the browser and sign in if asked. In the family dashboard, open the menu and choose “My account and my data”. Enter your email, choose “Erase my account” and confirm deletion.</string>
+    <string name="open_family_account">Open my account</string>
     <string name="open_playground">Open Aule in the browser</string>
     <string name="privacy_policy">Privacy policy</string>
     <string name="welcome_body">Follow what your child learns with Aule. This app is being built: meanwhile, the tutor works in the browser.</string>

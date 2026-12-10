@@ -17,6 +17,70 @@
         }
       }
     },
+    "close": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "erase_account": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar mi cuenta"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erase my account"
+          }
+        }
+      }
+    },
+    "erase_account_instructions": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre tu cuenta familiar en el navegador e inicia sesión si te lo pide. En el panel familiar, abre el menú y elige «Mi cuenta y mis datos». Escribe tu correo, pulsa «Borrar mi cuenta» y confirma el borrado."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open your family account in the browser and sign in if asked. In the family dashboard, open the menu and choose “My account and my data”. Enter your email, choose “Erase my account” and confirm deletion."
+          }
+        }
+      }
+    },
+    "open_family_account": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir mi cuenta"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open my account"
+          }
+        }
+      }
+    },
     "open_playground": {
       "localizations": {
         "es": {
