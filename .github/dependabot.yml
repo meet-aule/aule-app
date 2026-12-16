@@ -1,0 +1,27 @@
+# Weekly updates, each one at least a week old (cooldown): time for a
+# compromised release to be found and pulled before it is proposed here.
+# The same rules as aule-sw's and the store's.
+version: 2
+updates:
+  - package-ecosystem: gradle
+    commit-message:
+      prefix: "chore(android-deps)"
+    directory: /android
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      android-compatible:
+        update-types: [minor, patch]
+  - package-ecosystem: github-actions
+    commit-message:
+      prefix: "ci(actions)"
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      github-actions:
+        patterns: ['*']
