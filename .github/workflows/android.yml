@@ -28,7 +28,7 @@ jobs:
           distribution: temurin
           java-version: "17"
       # Android Gradle plugin 9.5 needs Gradle 9.6 or newer.
-      - uses: gradle/actions/setup-gradle@v5
+      - uses: gradle/actions/setup-gradle@v6
         with:
           gradle-version: "9.6.1"
       - name: Build, test and lint
